@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.bg-container {
+    background-image: url("https://new-assets.ccbp.in/frontend/static-website/moon-stars-bg.png");
+    height: 100vh;
+    background-size: cover;
+}
+
+.heading {
+    color: #ffffff;
+    font-family: BreeSrife;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.paragraph {
+    color: #ffffff;
+    font-family: BreeSerife;
+    font-size: 10px;
+    font-weight: bold;
+
+}
+
+.main-heading {
+    text-align: center;
+    padding: 100px;
+}
+
+.down-img {
+    background-image: url("https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/moon-bg.png");
+    height: 250px;
+    width: 450px;
+    background-size: cover;
+    margin: 20px;
+}
+
+.heading1 {
+    color: #ffffff;
+    font-family: BreeSerife;
+    font-size: 35px;
+    font-weight: bold;
+    padding: 100px;
+    text-align: center;
+}
+
+.paragraph2 {
+    color: #ffffff;
+    text-align: center;
+    margin: 10px;
+}
+
+.btn {
+    color: #ffffff;
+    background-color: #8e97fd;
+    border-radius: 20px;
+}
+
+
+.bg-container1 {
+    background-color: #03174c;
+    height: 100vh;
+    background-size: cover;
+}
+
+.img1 {
+    height: 250px;
+    width: 423px;
+}
+
+.heading2 {
+    color: #ffffff;
+    font-family: BreeSerife;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.paragraph3 {
+    color: #98a1bd;
+    font-size: 18px;
+    font-family: BreeSerif;
+}
+
+.main-heading3 {
+    margin: 15px;
+}
+
+.para {
+    color: #98a1bd;
+    font-size: 17px;
+    font-family: BreeSerife;
+    margin: 15px;
+}
+
+.heading3 {
+    color: #ffffff;
+    font-family: BreeSerife;
+    font-size: 25px;
+    margin: 15px;
+}
+
+.img2 {
+    height: 100px;
+    width: 150px;
+}
+
+.card {
+    background-color: #03174c;
+}
+
+.heading4 {
+    color: #ffffff;
+    font-family: BreeSerife;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.paragraph4 {
+    color: #98a1bd;
+    font-family: BreeSerife;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.card1 {
+    margin: 15px;
+}
+
+.btn1 {
+    color: #ffffff;
+    background-color: #8e97fd;
+    padding: 5px;
+    width: 100px;
+    border-radius: 20px;
+    margin: 15px;
+}
